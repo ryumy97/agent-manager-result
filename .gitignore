@@ -1,7 +1,0 @@
-virtualenv/
-__pycache__/
-*.pyc
-instance/
-site.db
-.env
-migrations/versions/
